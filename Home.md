@@ -81,7 +81,7 @@ Players can choose from different character classes, including:
 
 ##  Inventory
 - Slots for weapons, potions, and scrolls.
-- Items have multiple levels of rarity.qq
+- Items have multiple levels of rarity
 
 ##  Player Progression
 - Skill tree allowing players to customize character abilities.
