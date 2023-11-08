@@ -1,9 +1,9 @@
 # Lucidity Dungeon
 ## Timesheet in hours
 - Preparation: |||||
-- Design: |
+- Design: ||
 - Coding engine: |||||||||||||
-- Coding in unity: ||||||||||||||||
+- Coding in unity: |||||||||||||||||
 
 ## Main points to implement
 - Scenes
