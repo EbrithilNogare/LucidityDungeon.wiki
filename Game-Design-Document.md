@@ -1,11 +1,13 @@
 # Lucidity Dungeon
 
 ## Story
-The game is set within the dreams of a person, and the player must repeatedly journey into a mysterious dungeon, collecting artifacts and coins to improve their chances in subsequent dream runs. Each dream presents a unique level layout, but some common elements persist. The player has limited health and each character comes with distinct stats. The player's inventory contains slots for up to two weapons, multiple scrolls, and potions which help player in battle, which reward him with coins, key or weapon. Keys are used to open chests to get tokens, which can be used outside of dream to buy upgrades into dungoens next runs.
+The game is set within the dreams and the player must repeatedly journey into a mysterious dungeon, collecting artifacts and coins to improve their chances in subsequent dream runs.
+
+Each run presents a unique level layout. The player has limited health and each character comes with distinct stats. The player's inventory contains slots for up to two weapons, multiple scrolls, and potions that help the player in battle, which reward him with coins, keys, or weapons. Keys are used to open chests to get tokens, which can be used outside of the dream to buy permanent upgrades for the next runs.
 
 ## Game Overview
 ### Game Concept
-Lucidity Dungeon is a top-down 2D action-adventure game featuring grid-based movement and pixel art graphics. The game focuses on exploring dynamically generated dungeons while collecting items, battling NPCs, and progressing through a skill tree.
+Lucidity Dungeon is a top-down 2D action-adventure game featuring grid-based movement and pixel art graphics. The game focuses on exploring dynamically generated dungeons while collecting items, battling NPCs, and progressing through permanent upgrades.
 
 ### Genre
 - Action-Adventure
@@ -18,8 +20,8 @@ Lucidity Dungeon is designed for players who enjoy strategic action, RPG element
 ## Gameplay
 ### Game Structure
 The game is divided into two main locations:
-- **Base**: Where players can purchase equipment and establish a reset point.
-- **Dungeon**: The core gameplay area where players collect coins, artifacts, and venture through multiple levels (locked until unlocked).
+- **Base**: Players can purchase upgrades and establish a reset point.
+- **Dungeon**: The core gameplay area where players collect coins, and tokens, and venture through the dungeon map.
 
 ### Gameplay Mechanics
 - Top-down 2D grid-based movement.
@@ -30,7 +32,7 @@ The game is divided into two main locations:
 ### Player Character
 Players can choose from different character classes, including:
 - **Warrior**: Equipped with two weapons.
-- **Mage**: Scrolls have a chance not to depleate.
+- **Mage**: Scrolls have a chance not to deplete.
 - **Advanturer**: 30 more energy.
 - **Bard** Lower prices
 
@@ -52,12 +54,13 @@ Players can choose from different character classes, including:
 - Hostile NPCs based on their level.
 
 ##  Inventory
-- Slots for weapons, potions, and scrolls.
-- Items have multiple levels of rarity
+- Two weapons
+- Potions
+- Scrolls
 
 ##  Player Progression
-- Skill tree allowing players to customize character abilities.
-- Weapon types, spells, and other character-specific improvements.
+- Permanent upgrades buyable outside a dream for tokens from the last run.
+- Dungeon resetable weapons, spells, and potions.
 
 ##  Assets and Resources
 ### Art Assets
