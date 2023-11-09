@@ -5,7 +5,7 @@ The game is set within the dreams and the player must repeatedly journey into a 
 
 Each run presents a unique level layout. The player has limited health and each character comes with distinct stats. The player's inventory contains slots for up to two weapons, multiple scrolls, and potions that help the player in battle, which reward him with coins, keys, or weapons. Keys are used to open chests to get tokens, which can be used outside of the dream to buy permanent upgrades for the next runs.
 
-## Game Overview
+## Overwiew
 ### Game Concept
 Lucidity Dungeon is a top-down 2D action-adventure game featuring grid-based movement and pixel art graphics. The game focuses on exploring dynamically generated dungeons while collecting items, battling NPCs, and progressing through permanent upgrades.
 
@@ -67,11 +67,11 @@ Players can choose from different character classes, including:
 - Pixel art graphics from selected asset packs.
 - Backgrounds, character sprites, and environmental elements.
 
-## Sound and Music
+### Sound and Music
 Sound effects and music that match the game's retro pixel art style and enhance the player's immersion.
 Custom sound effects and music tracks for ambiance and immersion.
 
-##  Technical Requirements
+###  Technical Requirements
 - Platform: WebGL, and Android.
 - Development in Unity
 
