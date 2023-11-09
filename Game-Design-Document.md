@@ -79,14 +79,14 @@ Custom sound effects and music tracks for ambiance and immersion.
 ![sketchbook](https://github.com/EbrithilNogare/LucidityDungeon/assets/22661032/a0cec301-5df2-457c-873c-5e00566930f4)
 
 ## Inspiration:
-- Decked out (Minecraft)
-- Baldurs gate 3 (PC)
-- Mini dungeong RPG (Android)
+- [Decked out](https://hermitcraft.fandom.com/wiki/Decked_Out_2) (PC - Minecraft)
+- [Baldurs gate 3](https://store.steampowered.com/app/1086940/Baldurs_Gate_3/) (PC)
+- [Mini dungeon RPG](https://store.steampowered.com/app/1806030/Minimal_Dungeon_RPG/) (PC & Android)
 
 ##  Appendices
 ### References
 - [GitHub Repository with Game Assets](https://github.com/EbrithilNogare/LucidityDungeon/assets/22661032/050a272b-d1cb-4be2-8396-9d63ac8a1b41)
-- Pixel font from minecraft: https://www.dafont.com/minecraft.font
+- Pixel font from Minecraft: https://www.dafont.com/minecraft.font
 ---
 
 This Game Design Document provides an overview of "Lucidity Dungeon" and serves as a reference for the game's development and design. It outlines the story, gameplay mechanics, art style, and technical requirements necessary for the game's successful creation.
