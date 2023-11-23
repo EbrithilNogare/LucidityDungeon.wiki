@@ -7,4 +7,6 @@
 # Other
 | | |
 | :--: | :--: |
-| [Minecraft font](https://www.dafont.com/minecraft.font) | <img src="https://github.com/EbrithilNogare/LucidityDungeon/assets/22661032/d2054423-3540-4c3f-aa08-6d1227c07a31" width="500"> |
+| [Minecraft font](https://fontmeme.com/fonts/minecraft-font/) | <img src="https://github.com/EbrithilNogare/LucidityDungeon/assets/22661032/3ef99918-8e33-4802-b5ce-dd78d17ab30a" width="500"> |
+
+
