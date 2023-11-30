@@ -12,7 +12,6 @@
 - [ ] [A1] - Implement Save/Load for your game
 - [ ] [A4] - Use PCG (procedural content generation
 - [ ] [A10] - Smart non-trivial AI
-- [ ] [A16] - Game settings UI (audio groups, graphical settings, custom control binding, gameplay settings, etc.) 
 
 # Specific implementation
 - Scenes
