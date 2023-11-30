@@ -11,7 +11,7 @@
 
 - [ ] [A1] - Implement Save/Load for your game
 - [ ] [A4] - Use PCG (procedural content generation
-- [ ] [A10] - Smart non-trivial AI
+- [ ] [A??] - Achievements
 
 # Specific implementation
 - Scenes
