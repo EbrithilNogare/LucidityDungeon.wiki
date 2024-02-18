@@ -29,12 +29,12 @@ The game is divided into two main locations:
 - Combat against hostile NPCs.
 - Weapons, potions, and scrolls.
 
-### Player Character
-Players can choose from different character classes, including:
-- **Warrior**: Equipped with two weapons.
-- **Mage**: Scrolls have a chance not to deplete.
-- **Advanturer**: 30 more energy.
-- **Bard** Lower prices
+### ~Player Character~
+~Players can choose from different character classes, including:~
+- ~**Warrior**: Equipped with two weapons.~
+- ~**Mage**: Scrolls have a chance not to deplete.~
+- ~**Advanturer**: 30 more energy.~
+- ~**Bard** Lower prices~
 
 ## Art and Visuals
 - Pixel art style.
