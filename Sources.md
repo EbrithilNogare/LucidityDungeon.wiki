@@ -8,5 +8,6 @@
 | | |
 | :--: | :--: |
 | [Minecraft font](https://fontmeme.com/fonts/minecraft-font/) | <img src="https://github.com/EbrithilNogare/LucidityDungeon/assets/22661032/3ef99918-8e33-4802-b5ce-dd78d17ab30a" width="500"> |
+|[Sword sound](https://mixkit.co/free-sound-effects/sword/)||
 
 
