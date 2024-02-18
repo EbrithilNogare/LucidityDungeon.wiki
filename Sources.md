@@ -9,5 +9,13 @@
 | :--: | :--: |
 | [Minecraft font](https://fontmeme.com/fonts/minecraft-font/) | <img src="https://github.com/EbrithilNogare/LucidityDungeon/assets/22661032/3ef99918-8e33-4802-b5ce-dd78d17ab30a" width="500"> |
 |[Sword sound](https://mixkit.co/free-sound-effects/sword/)||
-
+|[Spell sound](https://mixkit.co/free-sound-effects/spell/)||
+|[Magic potion music and fx](https://mixkit.co/free-sound-effects/video-game/?page=3)||
+|[Achievement completed](https://mixkit.co/free-sound-effects/coin/)||
+|[Coins handling](https://mixkit.co/free-sound-effects/coin/)||
+|[Instant win](https://mixkit.co/free-sound-effects/win/)||
+|[Wooden floorboard creak](https://mixkit.co/free-sound-effects/doors/)||
+|[]()||
+|[]()||
+|[]()||
 
