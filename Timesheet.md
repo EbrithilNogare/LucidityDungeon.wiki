@@ -1,5 +1,5 @@
 ## Timesheet in hours
-- Preparation: ||||||
+- Preparation: |||||||
 - Design: |||||||||||||||
 - Coding engine: ||||||||||||||||||||||||||||||||
 - Coding in unity: |||||||||||||||||||||||||||||||||||||||||
